@@ -75,7 +75,13 @@ jobs:
             ./gradlew assembleDebug
           fi
 
+      - name: Show built APK files
+        run: |
+          find android -name "*.apk" -type f
+          ls -la android/app/build/outputs || true
+
       - uses: actions/upload-artifact@v4
         with:
           name: theme-maker-apk
-          path: android/app/buil
+          path: android/**/*.apk
+          if-no-files-found: error
