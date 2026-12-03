@@ -1,0 +1,6 @@
+{
+  "appId": "com.parsagames.thememaker",
+  "appName": "تم‌ساز",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
